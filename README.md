@@ -5,3 +5,4 @@ freelance sites. Every folder is named `YYYY-MM-DD-short-name` and has its own R
 
 | Date | Project | Client need |
 |---|---|---|
+| 2026-12-21 | [invoice-extractor](2026-12-21-invoice-extractor) | Pull vendor, dates, totals and line items out of PDF invoices into CSV/JSON |
