@@ -5,3 +5,4 @@ freelance sites. Every folder is named `YYYY-MM-DD-short-name` and has its own R
 
 | Date | Project | Client need |
 |---|---|---|
+| 2026-12-22 | [webhook-relay](2026-12-22-webhook-relay) | Receive Shopify/Stripe webhooks reliably and sync them into another system with retries and no duplicates |
